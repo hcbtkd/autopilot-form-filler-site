@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AutoPilot: Bulk Form Filler</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      color: #0f172a;
+      background: #f8fafc;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; font-size: 28px; }
+    h2 { margin-top: 28px; font-size: 18px; color: #1e293b; }
+    p, li { color: #334155; font-size: 15px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13.5px;
+    }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; }
+    a { color: #4f46e5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topnav { margin-bottom: 18px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topnav">
+      <a href="index.html">&larr; Back to AutoPilot: Bulk Form Filler</a> &middot;
+      <a href="terms.html">Terms &amp; Refunds</a>
+    </div>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 29, 2026 &middot; Contact: <a href="mailto:hamtkd786@gmail.com">hamtkd786@gmail.com</a></div>
+
+      <p>
+        <strong>AutoPilot: Bulk Form Filler</strong> (published by <strong>Shef Tech</strong>) is designed around local-first spreadsheet and web form automation. This Privacy Policy explains what information the browser extension accesses, how it is stored, and what external communications occur.
+      </p>
+
+      <h2>1. Data You Import (CSV, Pasted Tables, and Excel Files)</h2>
+      <p>
+        All files and table data you load into AutoPilot (such as names, dates, contact fields, tournament entries, or custom columns in <code>.csv</code>, <code>.tsv</code>, or <code>.xlsx</code> files) are parsed <strong>entirely locally inside your browser</strong>. Your spreadsheet data, field mappings, and execution logs are saved locally via <code>chrome.storage.local</code> on your device and are <strong>never uploaded to our servers</strong>.
+      </p>
+
+      <h2>2. Browser Permissions &amp; On-Demand Page Access</h2>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: AutoPilot does not inject into webpages when you open your browser or visit unrelated sites. Scripts run on the current tab <strong>only when you explicitly click "Launch Assistant on This Page"</strong>.</li>
+        <li>Optional Per-Site Permission (<code>optional_host_permissions</code>): Only if you toggle on <em>Multi-Page Auto-Continue</em> in Settings for a specific website does the browser grant temporary or ongoing permission for AutoPilot to resume across page reloads on that origin. You may revoke site access at any time from the Settings switch or browser extension settings.</li>
+        <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Stores your local spreadsheet dataset, field mapping rules, preferences, Pro license activation metadata, and free-tier entry quota counter.</li>
+      </ul>
+
+      <h2>3. License Activation &amp; Quota Sync</h2>
+      <p>
+        When you test the Free tier, AutoPilot stores an anonymous entry count and short non-reversible entry hashes locally and in <code>chrome.storage.sync</code> solely to track the 50-entry Free limit.
+      </p>
+      <p>
+        If you upgrade to Pro, payment processing is handled by <strong>Dodo Payments</strong>. When you activate, periodically validate, or deactivate a Pro license key, the extension makes direct HTTPS requests solely to Dodo Payments endpoints (<code>live.dodopayments.com</code> / <code>test.dodopayments.com</code>) containing only your license key, browser instance label, and instance identifier. We do not receive or store your credit card or banking information.
+      </p>
+
+      <h2>4. No Tracking, Analytics, or Ads</h2>
+      <p>
+        AutoPilot: Bulk Form Filler contains no third-party analytics SDKs, behavioral tracking pixels, advertising identifiers, or remote code execution.
+      </p>
+
+      <h2>5. Chrome Web Store Limited Use Compliance</h2>
+      <p>
+        The use and transfer of information received from Google Chrome / Microsoft Edge APIs strictly adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. Extension data is never sold, rented, used for creditworthiness, or used for personalized advertising.
+      </p>
+
+      <h2>6. Deleting Your Data</h2>
+      <p>
+        You can clear loaded datasets and submission history inside the extension at any time, deactivate your Pro license key from <strong>Settings &amp; Pro</strong>, or uninstall the extension from your browser to delete all local extension storage.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        Operated by <strong>Shef Tech</strong>. For privacy questions, data inquiries, or support requests, email <a href="mailto:hamtkd786@gmail.com">hamtkd786@gmail.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
